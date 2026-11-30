@@ -1,13 +1,11 @@
-# LangChain Framework
+pypdf
 langchain
 langchain-community
-
-# Google Gemini Embeddings
+langchain-core
+langchain-text-splitters
 langchain-google-genai
-
-# Groq LLM
 langchain-groq
-groq
+faiss-cpu
 
 # Environment Variables
 python-dotenv
