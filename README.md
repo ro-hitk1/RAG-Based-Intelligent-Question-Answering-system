@@ -6,7 +6,7 @@ The application retrieves relevant information from uploaded documents and uses 
 
 ## 🚀 Live Demo
 
-**Live Application:** [Add your Streamlit application URL here]
+**Live Application:** https://sentia-ai.streamlit.app/
 
 **GitHub Repository:** [RAG-Based Intelligent Question Answering System](https://github.com/ro-hitk1/RAG-Based-Intelligent-Question-Answering-system)
 
